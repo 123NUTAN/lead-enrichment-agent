@@ -1,0 +1,96 @@
+[
+  {
+    "domain": "postman.com",
+    "status": "success",
+    "pages_crawled": [
+      "https://postman.com",
+      "https://postman.com/company/about-postman",
+      "https://www.postman.com/company/contact-sales",
+      "https://postman.com/company/careers",
+      "https://postman.com/company/contact-us"
+    ],
+    "data": {
+      "company_overview": "Postman is an API platform designed to simplify the API lifecycle and enhance collaboration among developers. It enables users to build, test, and manage APIs efficiently, making it a leading tool in the API development space.",
+      "target_audience": "Software developers and engineering teams involved in API development and management.",
+      "contact_points": [
+        "help@postman.com",
+        "info-jp@postman.com",
+        "info@postman.com"
+      ],
+      "key_leadership": [
+        {
+          "name": "Abhinav Asthana",
+          "role": "CEO and Co-Founder",
+          "linkedin_url": null
+        },
+        {
+          "name": "Ankit Sobti",
+          "role": "Co-Founder",
+          "linkedin_url": null
+        },
+        {
+          "name": "Abhijit Kane",
+          "role": "Co-Founder",
+          "linkedin_url": null
+        }
+      ],
+      "data_confidence_score": 0.9
+    },
+    "usage": {
+      "prompt_tokens": 12132,
+      "completion_tokens": 316,
+      "total_tokens": 12448,
+      "estimated_cost_usd": 0.002009
+    },
+    "error": null
+  },
+  {
+    "domain": "supabase.com",
+    "status": "success",
+    "pages_crawled": [
+      "https://supabase.com",
+      "https://supabase.com/pricing",
+      "https://supabase.com/contact/sales",
+      "https://supabase.com/customers",
+      "https://supabase.com/customers/lovable"
+    ],
+    "data": {
+      "company_overview": "Supabase is an open-source backend-as-a-service platform that provides developers with a complete Postgres database, authentication, real-time APIs, and storage solutions. It enables users to build scalable applications quickly without the need for extensive backend infrastructure.",
+      "target_audience": "Developers and startups looking to build scalable applications with minimal backend setup, particularly those familiar with Postgres and modern web technologies.",
+      "contact_points": [],
+      "key_leadership": [],
+      "data_confidence_score": 0.8
+    },
+    "usage": {
+      "prompt_tokens": 12854,
+      "completion_tokens": 211,
+      "total_tokens": 13065,
+      "estimated_cost_usd": 0.002055
+    },
+    "error": null
+  },
+  {
+    "domain": "vapi.ai",
+    "status": "success",
+    "pages_crawled": [
+      "https://vapi.ai",
+      "https://vapi.ai/customers",
+      "https://vapi.ai/pricing",
+      "https://vapi.ai/careers"
+    ],
+    "data": {
+      "company_overview": "Vapi is a platform that enables developers to build, test, and deploy advanced voice AI agents quickly and efficiently. It offers enterprise-grade capabilities for organizations looking to enhance customer interactions through voice technology.",
+      "target_audience": "Developers and enterprises seeking to implement scalable voice AI solutions for customer support and engagement.",
+      "contact_points": [],
+      "key_leadership": [],
+      "data_confidence_score": 0.8
+    },
+    "usage": {
+      "prompt_tokens": 9434,
+      "completion_tokens": 167,
+      "total_tokens": 9601,
+      "estimated_cost_usd": 0.001515
+    },
+    "error": null
+  }
+]

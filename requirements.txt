@@ -1,0 +1,9 @@
+playwright
+beautifulsoup4
+html2text
+pydantic
+langchain-core
+langchain-openai
+langgraph
+duckduckgo-search
+python-dotenv
